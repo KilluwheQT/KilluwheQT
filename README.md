@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on RFID-Based Amusement Park Ticketing System | Ccs.Jrmsu Forum/Graduate Tracer<br>🌱 I’m currently learning Next.js <br>💬 Ask me about Vue | Tailwind | AI Models | My Projects<br>⚡ Fun fact i cant code well if no Redhorse on my side
+🔭 I’m currently working on RFID-Based Amusement Park Ticketing System | Ccs.Jrmsu Forum/Graduate Tracer <br>💬 Ask me about Vue | Tailwind | AI Models | My Projects<br>⚡ Fun fact i cant code well if no Redhorse on my side
 
 
 ## 🌐 Socials:
